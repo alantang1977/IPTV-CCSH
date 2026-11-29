@@ -4512,7 +4512,11 @@ https://live.hacks.tools/tv/ipv4/categories/卫视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/hong_kong.m3u,#genre#
+cctv-1hd,https://stream1.freetv.fun/6c3b43596fc8eae3b3f486d5414e64c7bf7d8e41baf05fb90fd07c5378237760.m3u8
 cctv1综合,https://stream1.freetv.fun/1fb3f86be0eebb643de89f0b93f912bf1b2c513819c63050a91cf9cdfe4ab196.ctv
+cctv1综合,https://stream1.freetv.fun/5ea694dedf81eabc3a9363cac99632afadb3d416016b833315847e5d1ee5dd3e.ctv
+tvbplus,https://stream1.freetv.fun/dec5e1d162ddc4e733fb714c2c8795323ccf94261596cffe7ee65f0034986c70.ctv
+翡翠台[geo-blocked],https://stream1.freetv.fun/f47d16542d51e01285a1b9ce86acd63ff3f5522b3a256f392628327f068a63fa.ctv
 
 
 https://gh.catmak.name/https://raw.githubusercontent.com/qingtingjjjjjjj/iptv-auto-update/main/my.txt,#genre#
@@ -4535,7 +4539,6 @@ https://live.zhoujie218.top/tv/iptv4.txt,#genre#
 昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 武进新闻,https://live.wjyanghu.com/live/CH1.m3u8
 武进生活,http://live.wjyanghu.com/live/CH2.m3u8
-西安都市,http://112.46.105.20:8009/hls/29/index.m3u8
 东丰,http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
 九台,http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild
 双辽,http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild
@@ -4614,6 +4617,7 @@ ABCNewsLive7,https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaf
 ABCNewsLive8,https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
 ABCNewsLive9,https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
 ABCNewsLive10,https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+ACLCornholeTV,https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 AmericanHorrors,http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 Cinevault80s(540p)[Geo-blocked],https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
 ComedyDynamics,https://d3a5mry3t5fzw9.cloudfront.net/playlist.m3u8
@@ -4623,6 +4627,7 @@ Gagsnetwork(576p),http://s7.merlive.am/gagsnetwork/index.m3u8
 GordonRamsay'sHell'sKitchen,https://jmp2.uk/plu-62ea45010d0611000839868c.m3u8
 HumorMill,https://du1gyxfing4ke.cloudfront.net/scheduler/scheduleMaster/152.m3u8
 JohnnyCarsonTV,https://vizioaaaa-johnnycarson-vizio-8fyqr.amagi.tv/playlist/vizioAAAA-johnnycarson-vizio/playlist.m3u8
+MaawjTV,https://maawjhls.wns.live/hls/stream.m3u8
 MidpenMediaCenterChannel26,https://5c2974786200d.streamlock.net/live-chan26/ngrp:ch26_all/playlist.m3u8
 MTVLive,http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 NewK-POP,https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
@@ -4633,6 +4638,7 @@ Reelz,https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
 ReelzFamous&Infamous,https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8
 RTR-PlanetaUS[Geo-blocked],https://stream.smotrim.ru/hls/planeta_rtr_usa/playlist.m3u8?entity=channel&id=513&sign=3ac5d8e2db71ef7fc3d4becbff7512d8
 SpiritTV[Not24/7],https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
+SportsFirstTV,https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 TMZ[Geo-blocked],https://pb-ryciga1q62u8o.akamaized.net/TMZ.m3u8
 
 
