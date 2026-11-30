@@ -4512,7 +4512,6 @@ https://live.hacks.tools/tv/ipv4/categories/卫视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/hong_kong.m3u,#genre#
-cctv-1hd,https://stream1.freetv.fun/6c3b43596fc8eae3b3f486d5414e64c7bf7d8e41baf05fb90fd07c5378237760.m3u8
 cctv1综合,https://stream1.freetv.fun/1fb3f86be0eebb643de89f0b93f912bf1b2c513819c63050a91cf9cdfe4ab196.ctv
 cctv1综合,https://stream1.freetv.fun/5ea694dedf81eabc3a9363cac99632afadb3d416016b833315847e5d1ee5dd3e.ctv
 tvbplus,https://stream1.freetv.fun/dec5e1d162ddc4e733fb714c2c8795323ccf94261596cffe7ee65f0034986c70.ctv
@@ -4537,8 +4536,7 @@ https://live.zhoujie218.top/tv/iptv4.txt,#genre#
 电影丧尸片,http://live.metshop.top/huya/21059578?cdn=alicdn
 延边2,http://stream5.jlntv.cn/wq/playlist.m3u8
 昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
-武进新闻,https://live.wjyanghu.com/live/CH1.m3u8
-武进生活,http://live.wjyanghu.com/live/CH2.m3u8
+长影频道,http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
 东丰,http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
 九台,http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild
 双辽,http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild
@@ -4608,6 +4606,7 @@ https://gh.catmak.name/https://raw.githubusercontent.com/alienlu/iptv/refs/heads
 https://gh.catmak.name/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv6.m3u,#genre#
 https://gh.catmak.name/https://raw.githubusercontent.com/yuanzl77/IPTV/refs/heads/main/live.txt,#genre#
 https://iptv-org.github.io/iptv/languages/zho.m3u,#genre#
+YanbianCineseComprehensiveChannel[Not24/7],https://srs.iybtv.cn/video/YBTV11/index.m3u8
 
 
 https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
@@ -4640,6 +4639,7 @@ RTR-PlanetaUS[Geo-blocked],https://stream.smotrim.ru/hls/planeta_rtr_usa/playlis
 SpiritTV[Not24/7],https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
 SportsFirstTV,https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 TMZ[Geo-blocked],https://pb-ryciga1q62u8o.akamaized.net/TMZ.m3u8
+WOXTV,https://www.woxtv.net/senal/woxtv.m3u8
 
 
 https://iptv-org.github.io/iptv/countries/tw.m3u,#genre#
