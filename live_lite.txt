@@ -1,5 +1,5 @@
 更新时间,#genre#
-20261209 12:29,https://codeberg.org/alantang/photo/raw/branch/main/Robot.mp4?contentid=2820180516001
+20261210 16:41,https://codeberg.org/alantang/photo/raw/branch/main/Robot.mp4?contentid=2820180516001
 
 
 央视频道,#genre#
@@ -214,6 +214,7 @@ CCTV12,http://kkk.888.3116598.xyz/api.php?n=tttt&id=UD8j7z&tk=FgM0vQMejxvG
 CCTV12,http://58.57.40.22:9901/tsfile/live/1012_1.m3u8
 CCTV12,http://8.134.101.151/cctvnews.php?id=cctv12
 CCTV12,https://live.goodiptv.club/api/bestv.php?id=cctv12hd8m/8000000
+CCTV12,http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV12,http://8.134.101.151/cctv12
 CCTV12,http://8.134.101.151/cctv12-m
 CCTV12,http://8.134.101.151/cctv12-n
@@ -626,8 +627,8 @@ CETV4,http://8.138.7.223/so/tool/live/20261201111421_00026.m3u8
 延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
 延边卫视,http://live.ybtvyun.com/video/s10016-6f0dfd97912f/index.m3u8?zjild
 延边卫视,http://live.ybtvyun.com/video/s10006-44f040627ca1/index.m3u8?zjild
-延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 延边卫视,https://srs.iyb983.cn:443/video/CYS/index.m3u8
+延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 延边卫视,http://8.134.101.151/yanbian
 延边卫视,http://8.134.101.151/ybws-1
 延边卫视,http://8.138.7.223/so/tool/live/20261205082241_00002.m3u8
