@@ -4815,7 +4815,6 @@ https://live.hacks.tools/tv/ipv4/categories/hong_kong.m3u,#genre#
 discoverykids,https://stream1.freetv.fun/bb7f1ff370bc4f3fedd17c6a6745f85c3ff4d805f979f661e5e3f5631e8e0bd7.m3u8
 rthk31,https://stream1.freetv.fun/bcd3e759b0c9f8807280e9cb8fc50c6919ffad577b1d5d21f392f601d93301bc.ctv
 atvplus,https://stream1.freetv.fun/253c8ec41eeef2eecbb6a75f46cf196ec86c5a9ccc72f778828417807739563c.m3u8
-viutv[geo-blocked],https://stream1.freetv.fun/ad77293b3968d9314a0a612d10a82fcd2617e3370c750355a5ff31cced30ca13.ctv
 prime,https://stream1.freetv.fun/e6a2e56b74d1d5290d8219e1973f4b7b0bf1e85e98130a210eade1ede67360ef.m3u8
 prime,https://stream1.freetv.fun/1c11185599447b07797934e6323f5ed6cea551e71803978de70464f6161fb263.m3u8
 
@@ -4849,9 +4848,9 @@ https://live.zhoujie218.top/tv/iptv4.txt,#genre#
 金枝欲孽,https://live.metshop.top/huya/29465847
 句容党建,http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 句容生活,http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+安徽导视,http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
 延边2,http://stream5.jlntv.cn/wq/playlist.m3u8
-武进新闻,https://live.wjyanghu.com/live/CH1.m3u8
-武进生活,http://live.wjyanghu.com/live/CH2.m3u8
+昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 东丰,http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
 九台,http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild
 双辽,http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild
@@ -4922,6 +4921,7 @@ https://gh.catmak.name/https://raw.githubusercontent.com/alienlu/iptv/refs/heads
 https://gh.catmak.name/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv6.m3u,#genre#
 https://gh.catmak.name/https://raw.githubusercontent.com/yuanzl77/IPTV/refs/heads/main/live.txt,#genre#
 https://iptv-org.github.io/iptv/languages/zho.m3u,#genre#
+HebeiTV(540p),https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 
 
 https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
@@ -5070,6 +5070,8 @@ https://gh.catmak.name/https://raw.githubusercontent.com/qingwen07/awesome-iptv/
 https://gh.catmak.name/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv6.m3u,#genre#
 https://gh.catmak.name/https://raw.githubusercontent.com/MemoryCollection/IPTV/refs/heads/main/itvlist.txt,#genre#
 https://iptv.b2og.com/txt/fmml_ipv6.txt,#genre#
+
+
 https://m3u.ibert.me/txt/fmml_dv6.txt,#genre#
 https://m3u.ibert.me/txt/o_cn.txt,#genre#
 Xizang_TV_Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
