@@ -4650,6 +4650,8 @@ https://l.gmbbk.com/upload/46004600.txt,#genre#
 
 
 https://wget.la/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u,#genre#
+贵州卫视4K,http://101.35.240.114:88/live.php?id=贵州卫视4K
+重庆卫视4K,http://101.35.240.114:88/live.php?id=重庆卫视4K
 
 
 https://gh.catmak.name/https://raw.githubusercontent.com/hostemail/cdn/main/live/tv.txt,#genre#
@@ -4661,10 +4663,12 @@ https://cnb.cool/junchao.tang/llive/-/git/raw/main/电视.txt,#genre#
 http://xn--elt51t.azip.dpdns.org:5008/?type=txt,#genre#
 https://live.hacks.tools/iptv/languages/zho.m3u,#genre#
 BeijingSatelliteTVHD,http://go.bkpcp.top/mg/bjws
+BRTVKakuChildrensChannel,http://221.120.140.115:8000/play/a01f
 CCTV13HD,http://go.bkpcp.top/mg/cctv13
 CTS,rtmp://59.124.75.138:1935/sat/tv111
 HarbinComprehensiveNewsChannel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
+LoveNature,https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
 
 
 https://live.iptv-free.com/iptv/languages/zho.m3u,#genre#
@@ -4791,6 +4795,7 @@ https://live.zhoujie218.top/tv/iptv4.txt,#genre#
 CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 刘德华电影,https://live.metshop.top/huya/11342424
+周星驰电影,https://live.metshop.top/huya/11342412
 成龙电影,https://live.metshop.top/huya/11342386
 李连杰电影,https://live.metshop.top/huya/11342390
 林正英电影,https://live.metshop.top/huya/11342421
@@ -4878,7 +4883,11 @@ https://iptv-org.github.io/iptv/languages/zho.m3u,#genre#
 https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
 AmericanHorrors,http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 Bonanza,https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
+BritBoxMysteries,https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8
 CBSenespanol,https://jmp2.uk/plu-668c5cb4f01dbe0008dd4082.m3u8
+ColdCaseFiles[Geo-blocked],https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8
+DogtheBountyHunter,https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8
+EbonyTVbyLionsgate[Geo-blocked],https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
 
 
 https://iptv-org.github.io/iptv/countries/tw.m3u,#genre#
